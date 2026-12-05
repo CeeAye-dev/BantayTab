@@ -1,0 +1,47 @@
+BantayTab 0.2.11 - private test build
+By Clarence Apat
+
+Disable older BantayTab builds before testing. Extract the ZIP, open Chrome
+or Brave's extensions page, enable Developer mode, and Load unpacked the
+BantayTab folder containing manifest.json. Reload the page you want to test.
+
+The report shows browser-reported ad and tracker rule matches since this
+page load, not a simulated number or count of visual ads. A dash means the
+browser did not return a count. Pop-ups show policy status, not a total.
+
+Ad and tracker protection starts on. The popup no longer shows the site
+and page switches. A previously paused site can be resumed from its notice.
+If the automatic count is limited, click the refresh arrow in the popup.
+Pop-up and JavaScript settings still apply to the current site; Ads and
+Trackers switches remain global.
+
+Automatic hiding needs Brave or Chrome site access. In the popup, choose
+Enable on all sites once if you want it everywhere. It runs automatically
+on allowed sites: supported cookie banners (visual only; no consent choice
+is submitted), ad spaces on Weather.com, and exact Patalastas ad labels.
+The last two follow the Ads switch. Existing site/page pauses are respected.
+If a page stops working, restrict BantayTab site access in the browser's
+extension details and reload. No new required permissions.
+
+Advanced keeps JavaScript and autoplay controls opt-in. Pop-ups and
+JavaScript require browser-settings permission. Block element still works.
+
+No analytics, external scripts or uploading. Standard uses a starter
+list, and Strict adds 31 ad/analytics rules in this update. Standard is unchanged. Disable all other blockers only on
+a test site when comparing, then restore them. Not every ad is covered.
+
+Counter test build (Load unpacked): Chrome provides block-rule feedback. No URLs or counts are uploaded or retained by BantayTab. A dash is an unavailable count, not zero.
+
+For Weather.com only, open the popup and choose Allow on this site.
+If an ad space is still visible, click Hide ad spaces again.
+
+Strict can also block image requests with both a specific ad folder and an
+explicit ad filename, and hide labeled ad containers on allowed sites.
+Ordinary images are not filtered just because they are GIFs or banners.
+YouTube in-video ads have not been verified.
+
+YouTube: Strict with Ads on blocks selected ad requests. With YouTube-only
+site access, it also removes recognized ad instructions before playback.
+Reload YouTube when you switch modes. No blackout, silence, or auto-skip
+is used. Some ads can still use other formats; live playback is unverified.
+If playback stops working, switch to Standard and reload the page.
